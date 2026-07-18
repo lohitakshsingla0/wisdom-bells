@@ -22,9 +22,11 @@ export default function Hero() {
           <a className="btn btn-ghost" href="#programs">Explore programs</a>
         </div>
         <div className="hero-trust">
-          <span>10+ years of mentoring</span>
-          <span>Kidpreneur book series</span>
-          <span>Nabha, Punjab</span>
+          <span>Money Skills</span>
+          <span>Phonics</span>
+          <span>English Language </span>
+          <span>Commerce & Economics </span>
+          <span>Holistic Development </span>
         </div>
       </div>
     </section>
