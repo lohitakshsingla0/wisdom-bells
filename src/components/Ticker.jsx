@@ -1,7 +1,7 @@
 const ITEMS = [
-  'New — The Kidpreneur Book Set: financial literacy for ages 5–8. Order on WhatsApp',
-  'Patiala! Money Skills Bootcamp at Tiny Trails · 25 & 26 July · 5–7 PM · DM "PATIALA" on Instagram',
-  'Admissions open — Commerce (XI–XII & B.Com), Spoken English, Grammar & Phonics · Call +91 78888 79982',
+  'Stay tuned — new book releases from Wisdom Bells are coming soon',
+  'Upcoming exhibitions — dates and venues will be announced shortly',
+  'Follow @wisdombellsnabha & @booksbywisdombells on Instagram for the latest updates',
 ]
 
 export default function Ticker() {

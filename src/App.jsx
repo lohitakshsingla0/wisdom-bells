@@ -1,4 +1,5 @@
 import { useEffect } from 'react'
+import Ticker from './components/Ticker.jsx'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import Strip from './components/Strip.jsx'
@@ -47,6 +48,7 @@ export default function App() {
 
   return (
     <>
+      <Ticker />
       <Header />
       <Hero />
       <Strip />
